@@ -1,0 +1,65 @@
+# Transformer From Scratch (English → Hindi)
+
+- [x] 1. Why text must become numbers
+- [x] 2. Word vs character vs subword tokenization
+- [x] 3. BPE intuition
+- [x] 4. Count adjacent pairs
+- [x] 5. Merge BPE pairs
+- [x] 6. Train BPE across a corpus
+- [x] 7. Save/apply merge rules
+- [x] 8. Spaces and Unicode considerations
+- [x] 9. English/Hindi tokenizers _(conceptually)_
+- [x] 10. Special tokens: BOS/EOS/UNK/PAD _(conceptually)_
+- [x] 11. Vocabulary construction
+- [x] 12. Token → ID / ID → token
+- [x] 13. Encode / decode
+- [x] 14. Unknown-token handling
+- [x] 15. Padding and batching _(conceptually)_
+- [x] 16. Embedding lookup
+- [x] 17. Why embeddings are learnable
+- [x] 18. Positional encoding
+- [x] 19. Self-attention
+- [x] 20. Query, Key, Value
+- [x] 21. Scaled dot-product attention
+- [x] 22. Attention masking
+- [x] 23. Multi-head attention
+- [x] 24. Why multiple heads
+- [ ] 25. Residual connections
+- [ ] 26. Layer normalization
+- [ ] 27. Feed-forward network
+- [ ] 28. Transformer encoder block
+- [ ] 29. Transformer decoder block
+- [ ] 30. Encoder self-attention
+- [ ] 31. Decoder masked self-attention
+- [ ] 32. Encoder-decoder cross-attention
+- [ ] 33. Why decoder needs encoder outputs
+- [ ] 34. Full Transformer architecture
+- [ ] 35. Teacher forcing
+- [ ] 36. Shifted decoder inputs/targets
+- [ ] 37. Output projection
+- [ ] 38. Softmax
+- [ ] 39. Cross-entropy loss
+- [ ] 40. Training loop
+- [ ] 41. Forward pass
+- [ ] 42. Backpropagation through the Transformer
+- [ ] 43. Gradient descent / Adam
+- [ ] 44. Learning-rate scheduling
+- [ ] 45. Weight initialization
+- [ ] 46. Dropout
+- [ ] 47. Padding masks
+- [ ] 48. Causal/look-ahead masks
+- [ ] 49. Train/validation split
+- [ ] 50. Evaluation with validation loss
+- [ ] 51. BLEU / translation evaluation
+- [ ] 52. Greedy decoding
+- [ ] 53. Autoregressive generation
+- [ ] 54. EOS-based stopping
+- [ ] 55. Beam search _(Optional initially)_
+- [ ] 56. English → Hindi training data preparation
+- [ ] 57. Batch construction
+- [ ] 58. Sequence-length handling
+- [ ] 59. GPU/tensor implementation
+- [ ] 60. Complete training pipeline
+- [ ] 61. Save/load model and tokenizer
+- [ ] 62. Inference pipeline
+- [ ] 63. Debugging shapes throughout the model
