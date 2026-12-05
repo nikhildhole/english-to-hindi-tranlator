@@ -24,15 +24,15 @@
 - [x] 22. Attention masking
 - [x] 23. Multi-head attention
 - [x] 24. Why multiple heads
-- [ ] 25. Residual connections
-- [ ] 26. Layer normalization
-- [ ] 27. Feed-forward network
-- [ ] 28. Transformer encoder block
-- [ ] 29. Transformer decoder block
-- [ ] 30. Encoder self-attention
-- [ ] 31. Decoder masked self-attention
-- [ ] 32. Encoder-decoder cross-attention
-- [ ] 33. Why decoder needs encoder outputs
+- [x] 25. Residual connections
+- [x] 26. Layer normalization
+- [x] 27. Feed-forward network
+- [x] 28. Transformer encoder block
+- [x] 29. Transformer decoder block
+- [x] 30. Encoder self-attention
+- [x] 31. Decoder masked self-attention
+- [x] 32. Encoder-decoder cross-attention
+- [x] 33. Why decoder needs encoder outputs
 - [ ] 34. Full Transformer architecture
 - [ ] 35. Teacher forcing
 - [ ] 36. Shifted decoder inputs/targets
